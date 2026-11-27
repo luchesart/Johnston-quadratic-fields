@@ -1,0 +1,15 @@
+name = "JohnstonQuadratic"
+version = "1.0.0"
+defaultTargets = ["QuadraticMertens"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Mertens"
+roots = ["Mertens.EulerBound"]
+
+[[lean_lib]]
+name = "QuadraticMertens"

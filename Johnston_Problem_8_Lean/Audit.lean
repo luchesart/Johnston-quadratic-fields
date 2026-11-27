@@ -1,0 +1,21 @@
+import QuadraticMertens
+#print axioms QuadraticMertens.first_crossing_five
+#print axioms QuadraticMertens.first_crossing_thirteen
+#print axioms QuadraticMertens.explicit_witnesses
+#print axioms QuadraticMertens.five_crossing_bounds
+#print axioms QuadraticMertens.thirteen_crossing_bounds
+#print axioms QuadraticMertens.integer_primeIdeals_five
+#print axioms QuadraticMertens.integer_primeIdeals_thirteen
+#print axioms QuadraticMertens.no_least_negative
+#print axioms QuadraticMertens.five_product_at_four
+#print axioms QuadraticMertens.thirteen_product_at_three
+#print axioms QuadraticMertens.positive_at_first_jumps
+#print axioms QuadraticMertens.Character.five_character_value
+#print axioms QuadraticMertens.Character.thirteen_character_value
+#print axioms QuadraticMertens.negative_at_two_of_large_residue
+#print axioms QuadraticMertens.Character.five_legendre_value
+#print axioms QuadraticMertens.Character.thirteen_legendre_value
+#print axioms QuadraticMertens.Character.five_LSeries_limit
+#print axioms QuadraticMertens.Character.thirteen_LSeries_limit
+#print axioms QuadraticMertens.five_product_eq_local
+#print axioms QuadraticMertens.thirteen_product_eq_local
